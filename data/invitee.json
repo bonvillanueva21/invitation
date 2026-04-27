@@ -1,0 +1,12 @@
+[
+  { "firstName": "Maria", "lastName": "Santos", "type": "GUEST", "code": "4827" },
+  { "firstName": "Jose", "lastName": "Reyes", "type": "GUEST", "code": "3159" },
+  { "firstName": "Ana", "lastName": "Cruz", "type": "GUEST", "code": "7264" },
+  { "firstName": "Carlo", "lastName": "Mendoza", "type": "GUEST", "code": "5831" },
+  { "firstName": "Liza", "lastName": "Garcia", "type": "GUEST", "code": "9042" },
+  { "firstName": "Ramon", "lastName": "Flores", "type": "GOD_PARENT", "code": "2736" },
+  { "firstName": "Cynthia", "lastName": "Torres", "type": "GOD_PARENT", "code": "6483" },
+  { "firstName": "Eduardo", "lastName": "Ramos", "type": "GOD_PARENT", "code": "1957" },
+  { "firstName": "Angelo", "lastName": "Villanueva", "type": "GOD_PARENT", "code": "8315" },
+  { "firstName": "Levi", "lastName": "Barellano", "type": "GUEST", "code": "4692" }
+]
